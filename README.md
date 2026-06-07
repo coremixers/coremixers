@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hey, I'm Kirill 👋
 
-<!--
-**coremixers/coremixers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a beginner developer learning systems programming from the ground up.
+Currently going through CS50 and building small projects in C.
+Next stop — C++, then Rust.
 
-Here are some ideas to get you started:
+📚 What I'm learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+CS50 — Harvard's intro to computer science
+Algorithms and data structures
+Low-level programming and memory management
+
+🔜 What's next
+
+C++ — systems programming, software development
+Rust — after C++
+
+🎯 Goal
+
+Learning systems programming to become a professional developer.
+Currently building the foundation — one project at a time.
+
+📬 Contact
+
+Telegram: @Coremix1
